@@ -1,0 +1,16 @@
+{
+  "description": "Projeto demonstrável da ProfitFlow: triagem automática de atendimento inicial no Instagram (classifica, responde, registra e chama humano).",
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT",
+  "main": "src/index.js",
+  "name": "profitflow-triagem-que-responde",
+  "scripts": {
+    "demo": "node src/demo.js",
+    "start": "node src/index.js",
+    "test": "node --test test/*.test.js"
+  },
+  "type": "module",
+  "version": "1.0.0"
+}
